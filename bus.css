@@ -1,0 +1,1047 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Background */
+.hero-section {
+  height: 500px;
+  background: url('https://static.abhibus.com/busimages/img/web-new-bg.webp') no-repeat center center/cover;
+  position: relative;
+}
+#abibus{
+    width: 50%;
+}
+
+/* Dark Overlay */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Search Card */
+.search-card {
+  background: #fff;
+  border-radius: 20px;
+}
+
+/* Nav Tabs */
+.nav-tabs .nav-link {
+  border: none;
+  font-weight: 600;
+  color: #555;
+}
+
+
+/* Custom Input */
+.custom-input {
+  border-radius: 12px;
+  background: #f3f3f3;
+  padding: 10px;
+}
+
+/* Search Button */
+.search-btn {
+  background-color: #d9534f;
+  color: white;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.search-btn:hover {
+  background-color: #c9302c;
+}
+
+
+.view-all {
+  color: #e74c3c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.view-all:hover {
+  text-decoration: underline;
+}
+
+.offer-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.offer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.offer-card img {
+  height: 160px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.offer-body h6 {
+  font-size: 15px;
+}
+
+.badge {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 20px;
+}
+
+
+.choose-section{
+
+background:#f5f5f5;
+
+}
+
+
+.info-card{
+
+padding:25px;
+
+border-radius:15px;
+
+height:150px;
+
+transition:0.3s;
+
+}
+
+
+.info-card h5{
+
+font-weight:bold;
+
+margin-bottom:10px;
+
+}
+
+
+.info-card p{
+
+color:#555;
+
+font-size:14px;
+
+}
+
+
+
+/* Card Colors */
+
+
+.card1{
+
+background:#dff2ea;
+
+}
+
+
+.card2{
+
+background:#e5ecf5;
+
+}
+
+
+.card3{
+
+background:#f4e6d5;
+
+}
+
+
+.card4{
+
+background:#eae3f5;
+
+}
+
+
+
+/* Hover Effect */
+
+
+.info-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0px 5px 20px rgba(0,0,0,0.2);
+
+}
+
+
+.srtc-section{
+
+padding:60px 0;
+
+background:#f5f5f5;
+
+}
+
+
+
+.view-btn{
+
+color:red;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+
+
+.bus-card{
+
+position:relative;
+
+border-radius:15px;
+
+overflow:hidden;
+
+cursor:pointer;
+
+}
+
+
+
+.bus-card img{
+
+width:100%;
+
+height:350px;
+
+object-fit:cover;
+
+}
+
+
+
+.overlay{
+
+position:absolute;
+
+bottom:0;
+
+left:0;
+
+right:0;
+
+padding:20px;
+
+background:linear-gradient(
+transparent,
+black
+);
+
+color:white;
+
+}
+
+
+
+.book-btn{
+
+background:transparent;
+
+border:1px solid red;
+
+color:red;
+
+padding:6px 15px;
+
+border-radius:20px;
+
+}
+
+
+
+.book-btn:hover{
+
+background:red;
+
+color:white;
+
+}
+
+
+
+.bus-card:hover{
+
+transform:translateY(-10px);
+
+transition:0.3s;
+
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+
+}
+
+
+
+.booking-section{
+
+padding:70px 0;
+
+background:#f5f5f5;
+
+}
+
+
+
+.title{
+
+font-weight:bold;
+
+margin-bottom:20px;
+
+}
+
+
+
+.booking-section p{
+
+color:#555;
+
+line-height:28px;
+
+margin-bottom:20px;
+
+}
+
+
+
+.main-img{
+
+width:80%;
+
+}
+
+
+
+@media(max-width:768px){
+
+.main-img{
+
+margin-top:30px;
+
+width:100%;
+
+}
+
+}
+
+
+
+.routes-section{
+
+padding:60px 0;
+
+background:#f5f5f5;
+
+}
+
+
+
+.route-card{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+background:white;
+
+padding:15px;
+
+border-radius:12px;
+
+margin-bottom:20px;
+
+border:1px solid #ddd;
+
+}
+
+
+
+.route-card img{
+
+width:60px;
+
+height:60px;
+
+border-radius:10px;
+
+object-fit:cover;
+
+}
+
+
+
+.route-card h5{
+
+flex:1;
+
+margin-left:20px;
+
+}
+
+
+
+.route-card button{
+
+border:1px solid gray;
+
+background:white;
+
+padding:6px 18px;
+
+border-radius:20px;
+
+}
+
+
+
+.route-card button:hover{
+
+background:black;
+
+color:white;
+
+}
+
+
+
+.route-card:hover{
+
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+
+transition:0.3s;
+
+}
+
+
+.benefits-section{
+
+padding:70px 0;
+
+background:#f5f5f5;
+
+}
+
+
+
+.benefits-section p{
+
+color:#555;
+
+line-height:28px;
+
+}
+
+
+
+.benefits-section ul{
+
+margin-top:20px;
+
+}
+
+
+
+.benefits-section li{
+
+margin-bottom:10px;
+
+font-size:16px;
+
+}
+
+
+
+.benefit-img{
+
+width:80%;
+
+}
+
+
+
+@media(max-width:768px){
+
+.benefit-img{
+
+margin-top:30px;
+
+width:100%;
+
+}
+
+}
+
+
+.offer-section{
+
+padding:60px 0;
+
+background:linear-gradient(
+to right,
+#ff6a6a,
+#ff8a8a
+);
+
+color:white;
+
+border-radius:20px;
+
+margin:30px;
+
+}
+
+
+
+.offer-section h2{
+
+font-weight:bold;
+
+margin-bottom:20px;
+
+}
+
+
+
+.offer-img{
+
+width:80%;
+
+}
+
+
+
+
+
+.book-section{
+
+padding:70px 0;
+
+}
+
+
+
+.book-section ul{
+
+margin-top:20px;
+
+}
+
+
+
+.book-section li{
+
+margin-bottom:10px;
+
+font-size:16px;
+
+}
+
+
+
+@media(max-width:768px){
+
+.offer-img{
+
+width:100%;
+
+margin-top:20px;
+
+}
+
+}
+
+
+.last-booking{
+
+padding:70px 0;
+
+background:#f5f5f5;
+
+}
+
+
+
+.last-booking h2{
+
+font-weight:bold;
+
+}
+
+
+
+.last-booking p{
+
+color:#555;
+
+line-height:28px;
+
+margin-bottom:20px;
+
+}
+
+
+
+.bus-img{
+
+width:90%;
+
+}
+
+
+
+@media(max-width:768px){
+
+.bus-img{
+
+margin-top:30px;
+
+width:100%;
+
+}
+
+}
+
+.best-booking{
+
+padding:70px 0;
+
+background:#f7f7f7;
+
+}
+
+
+
+.best-booking h2{
+
+font-weight:bold;
+
+}
+
+
+
+.best-booking p{
+
+line-height:28px;
+
+color:#555;
+
+}
+
+
+
+.best-img{
+
+width:90%;
+
+}
+
+
+
+
+
+.travels{
+
+padding:60px 0;
+
+}
+
+
+
+.travel-logo{
+
+width:150px;
+
+margin-bottom:20px;
+
+transition:0.3s;
+
+}
+
+
+
+.travel-logo:hover{
+
+transform:scale(1.1);
+
+}
+
+
+
+
+
+@media(max-width:768px){
+
+.best-img{
+
+margin-bottom:20px;
+
+width:100%;
+
+}
+
+}
+
+
+
+
+
+
+/* APP */
+
+.app-section{
+
+padding:40px;
+
+}
+
+
+
+.app-box{
+
+background:#eee;
+
+border-radius:20px;
+
+padding:30px;
+gap: 50px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+}
+
+
+
+.app-left img{
+
+width:150px;
+
+border-radius:20px;
+
+}
+
+
+
+.app-middle{
+
+width:40%;
+
+}
+
+
+
+.rating{
+
+margin-top:10px;
+
+}
+
+
+
+.score{
+
+background:lightgreen;
+
+padding:5px 5px;
+
+border-radius:10px;
+
+margin-right:10px;
+
+}
+
+
+
+.store{
+
+width:150px;
+
+/* display:block; */
+
+margin-bottom:10px;
+
+}
+
+
+
+.qr{
+
+width:120px;
+
+}
+
+
+
+/* ABOUT */
+
+.about{
+
+padding:40px;
+
+background:white;
+
+}
+
+
+
+.about h2{
+
+margin-bottom:20px;
+
+}
+
+
+
+.about p{
+
+color:#555;
+
+line-height:26px;
+
+}
+
+
+
+.link{
+
+color:red;
+
+cursor:pointer;
+
+}
+
+
+.routes{
+
+background:#f5f5f5;
+
+padding:40px;
+
+}
+
+
+.container{
+
+width:90%;
+
+margin:auto;
+
+}
+
+
+
+/* MENU */
+
+.menu{
+
+display:flex;
+
+gap:40px;
+
+border-bottom:1px solid gray;
+
+padding-bottom:10px;
+
+margin-bottom:20px;
+
+}
+
+
+.menu span{
+
+cursor:pointer;
+
+color:#444;
+
+}
+
+
+.active{
+
+color:red;
+
+border-bottom:3px solid red;
+
+padding-bottom:10px;
+
+}
+
+
+
+/* ROUTES */
+
+.route-box{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:40px;
+
+}
+
+
+.route-box p{
+
+margin:10px 0;
+
+color:#555;
+
+}
+
+
+
+/* LINKS */
+
+.links{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:15px;
+
+margin-top:10px;
+
+color:#555;
+
+}
+
+
+
+/* FOOTER */
+
+footer{
+
+background:#ddd;
+
+padding:20px;
+
+text-align:center;
+
+color:#555;
+
+}
+/* ================= DROPDOWN ================= */
+
+.input-group{
+position:relative;
+}
+
+
+/* Dropdown Box */
+
+.dropdown-box{
+
+position:absolute;
+
+top:55px;
+
+left:0;
+
+width:100%;
+
+background:white;
+
+border-radius:15px;
+
+box-shadow:0px 8px 25px rgba(0,0,0,0.2);
+
+display:none;
+
+z-index:1000;
+
+max-height:300px;
+
+overflow-y:auto;
+
+}
+
+
+/* Section Title */
+
+.dropdown-title{
+
+font-weight:bold;
+
+font-size:14px;
+
+padding:10px;
+
+background:#f5f5f5;
+
+}
+
+
+/* City Item */
+
+.city-item{
+
+padding:12px;
+
+cursor:pointer;
+
+border-bottom:1px solid #eee;
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+
+/* City Name */
+
+.city-name{
+
+font-weight:600;
+
+}
+
+
+/* State Name */
+
+.state{
+
+font-size:12px;
+
+color:gray;
+
+}
+
+
+/* Hover */
+
+.city-item:hover{
+
+background:#f2f2f2;
+
+}
+.fa-solid{
+color: rgb(167, 30, 30);
+}

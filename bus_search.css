@@ -1,0 +1,561 @@
+/* ================= BODY ================= */
+
+body{
+
+font-family:Arial, sans-serif;
+
+margin:0;
+
+background:#f5f5f5;
+
+}
+
+
+
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+
+/* Fixed Navbar */
+position:static;
+top:0;
+left:0;
+width:100%;
+z-index:100;
+
+}
+
+
+#abibus{
+width:120px;
+}
+
+.menu span{
+
+margin:0 20px;
+
+cursor:pointer;
+
+font-weight:500;
+
+}
+
+
+.right span{
+
+margin-left:20px;
+
+cursor:pointer;
+
+}
+
+
+
+
+
+/* ================= HERO ================= */
+
+.hero-section{
+
+height:300px;
+
+background:url("https://static.abhibus.com/busimages/img/web-new-bg.webp");
+
+background-size:cover;
+
+background-position:center;
+
+position:relative;
+
+}
+
+
+.hero-section::before{
+
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.3);
+
+}
+
+
+
+/* ================= SEARCH ================= */
+
+.search-bar{
+display:flex;
+gap:15px;
+padding:20px;
+background:white;
+justify-content:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+position:relative;
+/* margin-top:-50px; */
+border-radius:15px;
+width:80%;
+margin-left:auto;
+margin-right:auto;
+}
+
+.search-bar input{
+padding:12px;
+width:220px;
+border-radius:10px;
+border:1px solid #ccc;
+outline:none;
+}
+.search-bar button{
+background:red;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:10px;
+cursor:pointer;
+
+}
+
+.search-bar button:hover{
+background:#cc0000;
+}
+
+
+
+
+
+/* ================= DROPDOWN ================= */
+
+.input-box{
+position:relative;
+}
+
+
+
+.dropdown-box{
+position:absolute;
+top:45px;
+left:0;
+width:100%;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+border-radius:10px;
+display:none;
+z-index:1000;
+max-height:250px;
+overflow-y:auto;
+}
+
+
+
+.city{
+padding:12px;
+cursor:pointer;
+border-bottom:1px solid #eee;
+}
+
+.city:hover{
+background:#f2f2f2;
+}
+/* ================= PAGE ================= */
+.bus-page{
+display:flex;
+gap:20px;
+padding:30px;
+}
+
+/* ================= FILTER ================= */
+.filters{
+    
+width:260px;
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.filters h3{
+margin-top:0;
+}
+.btn-box{
+margin-bottom:20px;
+}
+#btn-box1{
+background:rgb(239, 236, 236);
+color:rgb(10, 10, 10);
+border:none;
+padding:8px 12px;
+}
+
+.btn-box1 button{
+margin:5px;
+padding:8px 12px;
+border-radius:8px;
+border:1px solid #ddd;
+background:white;
+cursor:pointer;
+
+}
+
+.btn-box1 button:hover{
+background:red;
+color:rgb(250, 243, 243);
+}
+
+/* ================= RESULTS ================= */
+.bus-results{
+flex:1;
+
+}
+/* SORT */
+.sort{
+background:white;
+padding:15px;
+border-radius:12px;
+margin-bottom:20px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+.sort span{
+margin-right:25px;
+cursor:pointer;
+font-weight:500;
+}
+/* ================= CARD ================= */
+.bus-card{
+background:white;
+padding:20px;
+border-radius:12px;
+margin-bottom:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+
+}
+.bus-card:hover{
+transform:translateY(-5px);
+}
+.bus-card h3{
+margin:0;
+}
+.bus-card p{
+margin:5px 0;
+color:gray;
+}
+.bus-card h4{
+margin:0;
+color:red;
+
+}
+.bus-card button{
+background:red;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+
+}
+.bus-card button:hover{
+background:#cc0000;
+}
+
+/* <----bus-card end----> */
+
+#assurd-logo{
+width:16%;
+vertical-align:middle;
+margin-right:5px;
+
+}
+.card{
+
+background:white;
+width:100%;
+height: 300px;
+border-radius:10px;
+padding:20px;
+box-shadow:0px 2px 8px rgba(0,0,0,0.1);
+
+}
+
+
+
+.top{
+
+display:flex;
+background-color: white;
+padding:20px;
+justify-content:space-between;
+
+}
+
+
+
+.assured{
+
+background:#e6f4ff;
+
+padding:5px 10px;
+
+border-radius:20px;
+
+font-size:12px;
+
+margin-right:10px;
+
+}
+
+
+.offer{
+
+background:#ffe5cc;
+
+color:#ff6600;
+
+padding:6px 20px;
+
+font-size:12px;
+
+position:relative;
+
+display:inline-block;
+
+font-weight:600;
+
+}
+
+
+/* Ribbon Arrow */
+
+.offer::after{
+
+content:"";
+
+position:absolute;
+
+right:-15px;
+
+top:0;
+
+border-top:14px solid transparent;
+
+border-bottom:14px solid transparent;
+
+border-left:15px solid #ffe5cc;
+
+}
+
+
+.berth{
+
+background:#eee;
+
+padding:6px 10px;
+
+border-radius:10px;
+
+display:inline-block;
+
+margin-top:10px;
+
+font-size:13px;
+
+}
+
+
+.center{
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+}
+
+
+.duration{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+
+.duration hr{
+
+width:80px;
+
+}
+
+
+
+.right{
+
+text-align:right;
+
+}
+
+
+.save{
+
+background:#dff5e1;
+
+color:green;
+
+padding:5px 10px;
+
+border-radius:20px;
+
+display:inline-block;
+
+font-size:12px;
+
+}
+
+
+.price{
+
+color:gray;
+
+margin:5px 0;
+
+}
+
+
+button{
+
+background:#e45b55;
+
+color:white;
+
+border:none;
+
+padding:12px 20px;
+
+border-radius:6px;
+
+cursor:pointer;
+
+margin-top:10px;
+
+}
+
+
+
+.bottom{
+
+margin-top:20px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+border-top:1px solid #eee;
+
+padding-top:10px;
+
+}
+
+
+.rating{
+
+background:green;
+
+color:white;
+
+padding:5px 10px;
+
+border-radius:6px;
+
+font-size:12px;
+
+}
+
+
+.insight{
+
+background:#e6f0ff;
+
+color:#2b5cff;
+
+border:none;
+
+padding:8px 15px;
+
+border-radius:20px;
+
+}
+
+
+.details{
+
+color:gray;
+
+}
+#select-seats{
+background:rgb(220, 30, 30);
+width: 150px;
+}
+.top{
+
+background:white;
+
+padding:20px;
+
+border-radius:10px;
+
+margin-bottom:20px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+box-shadow:0px 2px 8px rgba(0,0,0,0.1);
+
+}
+
+
+.left{
+
+width:40%;
+
+}
+
+
+.center{
+
+display:flex;
+
+gap:20px;
+
+align-items:center;
+
+}
+
+
+.right{
+
+width:20%;
+
+text-align:right;
+
+}
